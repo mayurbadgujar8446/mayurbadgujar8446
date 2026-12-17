@@ -2,7 +2,7 @@
 
 # Hi, I'm Mayur Ravindra Badgujar 👋
 
-### AI & Data Science Student • Full-Stack Developer • Competitive Programmer
+### AI & Data Science Student  • Competitive Programmer
 
 📍 **Dhule, Maharashtra, India**
 
