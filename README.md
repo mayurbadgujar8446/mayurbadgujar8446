@@ -35,7 +35,7 @@
 
 > *"Building AI-powered applications and scalable full-stack web solutions to solve real-world challenges."*
 
-- 🎓 **3rd-Year Bachelor's Student** in **Artificial Intelligence & Data Science** (`2024 – Present`)
+- 🎓 **3rd-Year Bachelor's Student** in **Artificial Intelligence & Data Science** 
 - 💻 Focused on **Python**, **Data Analysis**, **Machine Learning / NLP**, and **Full-Stack Web Development**
 - 🧩 Strong foundation in **Data Structures & Algorithms** with **1,500+ coding problems solved** on competitive programming platforms
 - 🌱 Exploring scalable backend architectures, semantic search, and data-driven applications
