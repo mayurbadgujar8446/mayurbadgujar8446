@@ -72,28 +72,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Highlights | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🍽️ Smart Canteen Management System** | Full-stack platform with email OTP verification, digital wallet, order management, reward points, automated email receipts, and admin dashboard | `Python` `Flask` `MySQL` `HTML/CSS/JS` | [GitHub](https://github.com/mayurbadgujar8446/SmartCanteenManagementSystem) |
-| **🤖 Multilingual Bot Assistant** | AI-powered multilingual chatbot with semantic search capabilities and suggestion prompts | `Python` `Flask` `PyTorch` `NLP` `Sentence Transformers` | [GitHub](https://github.com/mayurbadgujar8446/Multilingual-Bot-Assistant) |
-| **⏱️ Smart Task Scheduler** | Optimizes daily workloads and conflict-free schedules using Greedy & Dynamic Programming algorithms | `Python` `Flask` `Algorithms` `JavaScript` | [GitHub](https://github.com/mayurbadgujar8446/TaskScheduler) • [Live Demo](https://taskscheduler-production-dee3.up.railway.app/) |
-| **📋 Task Management System** | Responsive task tracker with profit calculation and schedule visualization | `Python` `Flask` `SQLite` `Bootstrap` | [GitHub](https://github.com/mayurbadgujar8446/Task-Magament-System) • [Live Demo](https://task-magament-system-production.up.railway.app/) |
-| **🌐 Developer Portfolio** | Interactive personal portfolio with dark/light theme and animated neural network backdrop | `React` `JavaScript` `CSS3` | [GitHub](https://github.com/mayurbadgujar8446/Myportfolio) • [Live Site](https://myportfolio-pied-ten-58.vercel.app) |
-
----
-
-## 📈 Experience & Milestones
-
-| Role / Milestone | Organization / Focus | Period |
-| :--- | :--- | :--- |
-| **AI & Data Science Student** | Bachelor's Degree Program | `2024 – Present` |
-| **Full-Stack Developer** | Personal Projects (`4+` applications) | `2025 – Present` |
-| **Competitive Programmer** | [CodeChef](https://www.codechef.com/users/mayur_badgujar) (`1,500+` problems solved) | `2026 – Present` |
-
----
-
 <div align="center">
 
 ### 📬 Let's Connect!
