@@ -60,12 +60,9 @@
 <p>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
 
 </div>
@@ -76,7 +73,7 @@
 
 ### 📬 Let's Connect!
 
-Open to opportunities and collaborations in **Artificial Intelligence**, **Data Science**, and **Full-Stack Development**.
+Open to opportunities and collaborations in **Artificial Intelligence** and **Data Science**.
 
 <a href="https://myportfolio-pied-ten-58.vercel.app">
   <img src="https://img.shields.io/badge/Visit_My_Portfolio-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=0f1419" alt="Visit My Portfolio" />
