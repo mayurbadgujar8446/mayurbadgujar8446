@@ -7,7 +7,7 @@
 📍 **Dhule, Maharashtra, India**
 
 <p>
-  <a href="https://myportfolio-pied-ten-58.vercel.app">
+  <a href="https://mayurbadgujarportfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-0f1419?style=for-the-badge&logo=vercel&logoColor=2dd4bf" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/mayurrbadgujar">
@@ -75,7 +75,7 @@
 
 Open to opportunities and collaborations in **Artificial Intelligence** and **Data Science**.
 
-<a href="https://myportfolio-pied-ten-58.vercel.app">
+<a href="https://mayurbadgujarportfolio.vercel.app/">
   <img src="https://img.shields.io/badge/Visit_My_Portfolio-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=0f1419" alt="Visit My Portfolio" />
 </a>
 <a href="mailto:mayurbadgujar8446@gmail.com">
