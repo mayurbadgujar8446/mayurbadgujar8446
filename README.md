@@ -33,7 +33,7 @@
 
 ## 🧑‍💻 About Me
 
-> *"Building AI-powered applications and scalable full-stack web solutions to solve real-world challenges."*
+> *"Building AI-powered applications and scalable web solutions to solve real-world challenges."*
 
 - 🎓 **3rd-Year Bachelor's Student** in **Artificial Intelligence & Data Science** 
 - 💻 Focused on **Python**, **Data Analysis** and **Machine Learning / NLP**
